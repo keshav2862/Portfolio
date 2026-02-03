@@ -107,7 +107,7 @@ ul {
 
 /* ===== Hero Spotlight Section ===== */
 .hero-spotlight {
-    padding: 100px 40px 90px;
+    padding: 80px 40px 50px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -269,10 +269,11 @@ ul {
 }
 
 .intro-terminal {
-    background: var(--bg-card);
-    border-radius: var(--radius-lg);
+    background: var(--accent-dark);
+    border-radius: 12px;
     overflow: hidden;
     box-shadow: var(--shadow-lg);
+    margin-top: 15px;
     border: 1px solid var(--border-color);
 }
 
@@ -310,7 +311,7 @@ ul {
 }
 
 .terminal-body {
-    padding: 28px;
+    padding: 12px 18px;
     background: linear-gradient(135deg, var(--accent-dark), #0a3a2c);
 }
 
@@ -327,18 +328,18 @@ ul {
 }
 
 .hero-name {
-    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
     font-weight: 700;
     color: white;
-    margin: 8px 0 20px;
-    line-height: 1.15;
+    margin: 2px 0 8px;
+    line-height: 1.1;
 }
 
 .role-output {
     font-family: var(--font-mono);
-    font-size: 1.1rem;
+    font-size: 0.95rem;
     color: var(--accent-light);
-    margin-bottom: 16px;
+    margin-bottom: 8px;
 }
 
 .typing .typed-text {
@@ -431,6 +432,44 @@ ul {
 
 .hero-link:hover svg {
     color: white;
+}
+
+/* Featured Demos Section */
+.featured-demos {
+    margin-top: -4px;
+}
+
+.demos-label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.demo-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.demo-button {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: var(--transition-base);
+}
+
+.demo-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+    background: linear-gradient(135deg, #8b5cf6, #6366f1);
 }
 
 /* Skills Banner */
