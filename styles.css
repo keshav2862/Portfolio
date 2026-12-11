@@ -90,16 +90,8 @@ a:focus:not(:focus-visible) {
     height: 54px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 16px;
-}
-
-.brand {
-    font-size: 0.9375rem;
-    font-weight: 600;
-    letter-spacing: -0.015em;
-    color: var(--text);
-    white-space: nowrap;
 }
 
 .site-nav {
@@ -790,12 +782,8 @@ a:focus:not(:focus-visible) {
         padding: 0 16px;
     }
 
-    .brand {
-        font-size: 0.85rem;
-    }
-
     .site-nav {
-        gap: 12px;
+        gap: 14px;
     }
 
     .site-nav .nav-link:nth-child(4),
