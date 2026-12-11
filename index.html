@@ -4,12 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Keshav Narayan Srinivasan - Software & AI Engineer">
-    <title>Keshav Srinivasan | Software & AI Engineer</title>
+    <meta name="description"
+        content="Keshav Narayan Srinivasan — Software Engineer & AI Specialist building production LLM agents, RAG and evaluation pipelines, and financial data platforms.">
+    <title>Keshav Narayan Srinivasan — Software Engineer - AI</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <!-- Google Analytics -->
@@ -23,1030 +24,740 @@
 </head>
 
 <body>
-    <!-- Floating Navigation -->
-    <nav class="nav-float">
-        <div class="nav-pill">
-            <a href="#home" class="nav-dot active" data-section="home"><span>Home</span></a>
-            <a href="#skills" class="nav-dot" data-section="skills"><span>Skills</span></a>
-            <a href="#journey" class="nav-dot" data-section="journey"><span>Journey</span></a>
-            <a href="#experience" class="nav-dot" data-section="experience"><span>Experience</span></a>
-            <a href="#education" class="nav-dot" data-section="education"><span>Education</span></a>
-            <a href="#projects" class="nav-dot" data-section="projects"><span>Projects</span></a>
-            <a href="#research" class="nav-dot" data-section="research"><span>Research</span></a>
-            <a href="#achievements" class="nav-dot" data-section="achievements"><span>Achievements</span></a>
-            <a href="#beyond" class="nav-dot" data-section="beyond"><span>Beyond Code</span></a>
-            <a href="#connect" class="nav-dot" data-section="connect"><span>Connect</span></a>
+    <!-- Minimal Sticky Header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#top" class="brand">Keshav Narayan Srinivasan</a>
+            <nav class="site-nav" aria-label="Primary navigation">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero-spotlight" id="home">
-        <div class="hero-container">
-            <!-- Large Profile Photo -->
-            <div class="profile-spotlight">
-                <div class="profile-frame">
-                    <img src="profile.jpg" alt="Keshav Narayan Srinivasan" class="profile-image">
-                    <div class="profile-decoration dec-1"></div>
-                    <div class="profile-decoration dec-2"></div>
-                    <div class="profile-decoration dec-3"></div>
-                </div>
-                <div class="floating-badge badge-1">
-                    <span class="badge-icon">🎓</span>
-                    <span class="badge-text">M.S. CSE</span>
-                </div>
-                <div class="floating-badge badge-2">
-                    <span class="badge-icon">📍</span>
-                    <span class="badge-text">Seattle</span>
-                </div>
-                <div class="floating-badge badge-3">
-                    <span class="badge-icon">💼</span>
-                    <span class="badge-text">Open to Work</span>
-                </div>
-            </div>
-
-            <!-- Intro Content -->
-            <div class="hero-intro">
-                <div class="intro-terminal">
-                    <div class="terminal-header">
-                        <span class="terminal-dot"></span>
-                        <span class="terminal-dot"></span>
-                        <span class="terminal-dot"></span>
-                        <span class="terminal-title">about.sh</span>
+    <main id="top" class="container">
+        <!-- Hero & About Side-by-Side -->
+        <section class="section top-bento" id="about" aria-label="Introduction and About">
+            <div class="card hero-card">
+                <div class="hero-top">
+                    <div class="avatar-frame">
+                        <img src="profile.jpg" alt="Keshav Narayan Srinivasan" class="avatar" width="224"
+                            height="224">
                     </div>
-                    <div class="terminal-body">
-                        <p class="terminal-line"><span class="prompt">$</span> whoami</p>
-                        <h1 class="hero-name">Keshav Narayan<br>Srinivasan</h1>
-                        <p class="terminal-line"><span class="prompt">$</span> cat role.txt</p>
-                        <p class="role-output">Software & AI Engineer</p>
-                        <p class="terminal-line typing"><span class="prompt">$</span> echo "<span
-                                class="typed-text"></span><span class="cursor">|</span>"</p>
+                    <div class="hero-identity">
+                        <h1>Keshav Narayan Srinivasan</h1>
+                        <p class="hero-role">Software Engineer - AI</p>
+                        <div class="hero-meta">
+                            <span class="meta-company">Excelsior Energy Capital <span class="meta-via">(via Dream Portal
+                                    Studio)</span></span>
+                            <span class="meta-location">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                Bellevue, WA
+                            </span>
+                        </div>
                     </div>
                 </div>
 
-                <div class="featured-demos">
-                    <span class="demos-label">Try my latest live projects:</span>
-                    <div class="demo-buttons">
-                        <a href="https://lexigraph.streamlit.app/" target="_blank" class="demo-button">
-                            LexiGraph
+                <p class="hero-bio">
+                    Software Engineer - AI | Building full-stack financial data platforms and production LLM agents,
+                    RAG &amp; evaluation pipelines for investment operations | Python, FastAPI, Next.js, PostgreSQL |
+                    Master's in Computer Science from the University at Buffalo
+                </p>
+
+                <div class="hero-actions">
+                    <div class="social-actions">
+                        <a href="mailto:keshavnarayan1702@gmail.com" class="btn btn-primary">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            Email
                         </a>
-                        <a href="https://devflowai.streamlit.app/" target="_blank" class="demo-button">
-                            DevFlow.AI
+                        <a href="https://github.com/keshav2862" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                            GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/keshavnarayan1702/" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                            LinkedIn
                         </a>
                     </div>
                 </div>
-
-                <div class="stats-grid">
-                    <div class="stat-item">
-                        <span class="stat-number">1</span>
-                        <span class="stat-label">Publication</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">12+</span>
-                        <span class="stat-label">Projects</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-number">1</span>
-                        <span class="stat-label">Internship</span>
-                    </div>
-                </div>
-
-                <div class="hero-links">
-                    <a href="https://github.com/keshav2862" target="_blank" class="hero-link">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                        </svg>
-                    </a>
-                    <a href="https://linkedin.com/in/keshavnarayan1702/" target="_blank" class="hero-link">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                        </svg>
-                    </a>
-                    <a href="mailto:keshavnarayan1702@gmail.com" class="hero-link">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                            <polyline points="22,6 12,13 2,6" />
-                        </svg>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="skills-banner">
-            <span class="skills-label">Most fluent in</span>
-            <div class="marquee-track">
-                <span class="skill-chip">Python</span>
-                <span class="skill-chip">C++</span>
-                <span class="skill-chip">SQL</span>
-                <span class="skill-chip">PyTorch</span>
-                <span class="skill-chip">TensorFlow</span>
-                <span class="skill-chip">PostgreSQL</span>
-                <span class="skill-chip">LangChain</span>
-            </div>
-        </div>
-
-        <div class="about-banner">
-            <p>I'm a <strong>Software & AI Engineer</strong> with a builder mindset. I turn messy ideas into clean,
-                reliable systems — from database engines I can reason about to LLM features I can measure and improve.
-            </p>
-        </div>
-
-        <a href="#skills" class="scroll-down-btn">
-            <span>Scroll Down</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12l7 7 7-7" />
-            </svg>
-        </a>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="skills-section" id="skills">
-        <div class="section-header">
-            <span class="section-tag">// TECHNICAL_SKILLS</span>
-            <h2>Skills & Technologies</h2>
-            <p class="section-subtitle">Technologies I work with</p>
-        </div>
-
-        <div class="skills-container">
-            <div class="skill-category">
-                <div class="category-header">
-                    <span class="category-icon">💻</span>
-                    <h3>Languages</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>Python</span>
-                    <span>C++</span>
-                    <span>C</span>
-                    <span>SQL</span>
-                    <span>JavaScript</span>
-                </div>
             </div>
 
-            <div class="skill-category">
-                <div class="category-header">
-                    <span class="category-icon">🛠️</span>
-                    <h3>Software</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>Raspbian</span>
-                    <span>Arduino IDE</span>
-                    <span>PostgreSQL</span>
-                    <span>Visual Studio</span>
-                    <span>Docker</span>
-                    <span>Git</span>
-                    <span>Cisco Packet Tracer</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <div class="category-header">
-                    <span class="category-icon">📊</span>
-                    <h3>Toolkits</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>Scikit-Learn</span>
-                    <span>Scipy</span>
-                    <span>Numpy</span>
-                    <span>Pandas</span>
-                    <span>Matplotlib</span>
-                    <span>Transformers</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <div class="category-header">
-                    <span class="category-icon">☁️</span>
-                    <h3>Cloud</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>AWS</span>
-                    <span>Thingspeak</span>
-                    <span>Adafruit</span>
-                    <span>Firebase</span>
-                    <span>HiveMQTT</span>
-                    <span>Google CloudSQL</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <div class="category-header">
-                    <span class="category-icon">⚡</span>
-                    <h3>Frameworks</h3>
-                </div>
-                <div class="skill-tags">
-                    <span>Spark</span>
-                    <span>PyTorch</span>
-                    <span>TensorFlow</span>
-                    <span>Keras</span>
-                    <span>LangChain</span>
-                    <span>Llama-Index</span>
-                    <span>OpenAI</span>
-                    <span>CUDA</span>
-                </div>
-            </div>
-        </div>
-
-        <a href="#journey" class="scroll-down-btn">
-            <span>Journey</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12l7 7 7-7" />
-            </svg>
-        </a>
-    </section>
-
-    <!-- Journey Section -->
-    <section class="journey-section" id="journey">
-        <div class="section-header">
-            <span class="section-tag">// MY_JOURNEY</span>
-            <h2>From Curiosity to Creation</h2>
-            <p class="section-subtitle">The path that shaped who I am today</p>
-        </div>
-
-        <div class="journey-container">
-            <div class="journey-track">
-                <div class="track-progress"></div>
-            </div>
-
-            <div class="journey-steps">
-                <div class="journey-step" data-step="1">
-                    <div class="step-marker">
-                        <span class="step-number">01</span>
-                    </div>
-                    <div class="step-content">
-                        <span class="step-year">High School</span>
-                        <h3>The Spark</h3>
-                        <p>Discovered my love for computer science when I built a website for the high school student
-                            body elections. With an inherent knack for mathematics and logical reasoning, I was drawn
-                            into the absorbing realm of technology.</p>
-                        <div class="step-tags">
-                            <span>First Website</span>
-                            <span>Mathematics</span>
-                            <span>Logical Reasoning</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="journey-step" data-step="2">
-                    <div class="step-marker">
-                        <span class="step-number">02</span>
-                    </div>
-                    <div class="step-content">
-                        <span class="step-year">Tech Exploration</span>
-                        <h3>Igniting the Passion</h3>
-                        <p>Participation in inter-school tech fests and guest lectures on IoT and ML served as a
-                            catalyst for my decision to pursue Computer Science with specialization in IoT and
-                            Automation.</p>
-                        <div class="step-tags">
-                            <span>Tech Fests</span>
-                            <span>IoT & ML</span>
-                            <span>Guest Lectures</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="journey-step" data-step="3">
-                    <div class="step-marker">
-                        <span class="step-number">03</span>
-                    </div>
-                    <div class="step-content">
-                        <span class="step-year">2020-2024</span>
-                        <h3>Building Foundations</h3>
-                        <p>B.Tech in CSE at SASTRA University. Gained exposure through multiple projects, published
-                            research papers, and built a solid foundation in DSA, Cloud Computing, Industrial IoT,
-                            Python, and ML Techniques.</p>
-                        <div class="step-tags">
-                            <span>SASTRA University</span>
-                            <span>B.Tech CSE</span>
-                            <span>Research & Projects</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="journey-step" data-step="4">
-                    <div class="step-marker">
-                        <span class="step-number">04</span>
-                    </div>
-                    <div class="step-content">
-                        <span class="step-year">2024</span>
-                        <h3>Industry Reality</h3>
-                        <p>SDE Intern at Securden — built production RAG chatbots, NL2SQL assistants, and benchmarked
-                            LLMs for enterprise deployment. Learned what it takes to ship AI features that real users
-                            depend on.</p>
-                        <div class="step-tags">
-                            <span>Securden Inc.</span>
-                            <span>RAG & LLMs</span>
-                            <span>Production Systems</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="journey-step active" data-step="5">
-                    <div class="step-marker">
-                        <span class="step-number">05</span>
-                    </div>
-                    <div class="step-content">
-                        <span class="step-year">NOW</span>
-                        <h3>Ready for Impact</h3>
-                        <p>Completed M.S. at SUNY Buffalo with 3.57 GPA. Built database engines, AI agent frameworks,
-                            knowledge graphs. Now seeking full-time opportunities to create meaningful impact.</p>
-                        <div class="step-tags">
-                            <span>M.S. Complete</span>
-                            <span>Job Ready</span>
-                            <span>Seattle, WA</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <a href="#experience" class="scroll-down-btn">
-            <span>Experience</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12l7 7 7-7" />
-            </svg>
-        </a>
-    </section>
-
-    <!-- Professional Experience Section -->
-    <section class="experience-section" id="experience">
-        <div class="section-header">
-            <span class="section-tag">// PROFESSIONAL_EXPERIENCE</span>
-            <h2>Industry Experience</h2>
-            <p class="section-subtitle">Real-world impact through software</p>
-        </div>
-
-        <div class="experience-container">
-            <div class="exp-card-large">
-                <div class="exp-header-bar">
-                    <div class="company-info-row">
-                        <div class="company-logo-large">S</div>
-                        <div class="company-details">
-                            <h3>Securden, Inc. <a href="https://chatbot.passden.com/" target="_blank"
-                                    class="live-demo-btn">Live Demo 🔗</a></h3>
-                            <span class="role-title">Software Development Engineer Intern</span>
-                        </div>
-                    </div>
-                    <div class="exp-meta-info">
-                        <span class="location-tag">📍 Chennai, India</span>
-                        <span class="duration-tag">January - May 2024</span>
-                    </div>
-                </div>
-
-                <div class="exp-tech-row">
-                    <span>Python</span>
-                    <span>Django</span>
-                    <span>LangChain</span>
-                    <span>LlamaIndex</span>
-                    <span>PostgreSQL</span>
-                    <span>JavaScript</span>
-                    <span>AWS</span>
-                </div>
-
-                <div class="exp-achievements">
-                    <div class="achievement-item">
-                        <div class="achievement-icon">🤖</div>
-                        <div class="achievement-text">
-                            <h4>Multi-Language RAG Chatbot</h4>
-                            <p>Built a multi-language chatbot using Retrieval-Augmented Generation, improving contextual
-                                accuracy and customer query handling across different languages.</p>
-                        </div>
-                    </div>
-
-                    <div class="achievement-item">
-                        <div class="achievement-icon">⚡</div>
-                        <div class="achievement-text">
-                            <h4>RAG Pipeline Architecture</h4>
-                            <p>Designed RAG pipelines with LangChain and LlamaIndex, integrating persistent local and
-                                cloud vector stores to streamline data retrieval and reduce startup delays from minutes
-                                to seconds.</p>
-                        </div>
-                    </div>
-
-                    <div class="achievement-item">
-                        <div class="achievement-icon">📊</div>
-                        <div class="achievement-text">
-                            <h4>LLM Benchmarking (+8% Relevancy)</h4>
-                            <p>Benchmarked OpenAI GPT-3.5 and Mistral-7B on AWS GPU instances, improving answer
-                                relevancy by 8% in evaluation while analyzing latency and cost trade-offs for enterprise
-                                deployment.</p>
-                        </div>
-                    </div>
-
-                    <div class="achievement-item">
-                        <div class="achievement-icon">💬</div>
-                        <div class="achievement-text">
-                            <h4>NL2SQL Internal Tool</h4>
-                            <p>Developed an internal NL2SQL chatbot integrated with PostgreSQL, enabling employees to
-                                query organizational data in natural language and reducing manual reporting overhead
-                                significantly.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <a href="#education" class="scroll-down-btn">
-            <span>Education</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12l7 7 7-7" />
-            </svg>
-        </a>
-    </section>
-
-    <!-- Academic Experience Section -->
-    <section class="education-section" id="education">
-        <div class="section-header">
-            <span class="section-tag">// ACADEMIC_BACKGROUND</span>
-            <h2>Education</h2>
-            <p class="section-subtitle">Building a strong foundation</p>
-        </div>
-
-        <div class="education-grid">
-            <div class="edu-card masters">
-                <div class="edu-badge-large">🎓</div>
-                <div class="edu-status">Completed</div>
-                <h3>Master of Science</h3>
-                <h4>Computer Science and Engineering</h4>
-                <p class="edu-school">State University of New York, Buffalo</p>
-                <div class="edu-meta-row">
-                    <span class="gpa-badge">GPA: 3.57/4.0</span>
-                    <span class="date-badge">December 2025</span>
-                </div>
-                <div class="coursework">
-                    <h5>Key Coursework</h5>
-                    <div class="course-chips">
-                        <span>Design and Analysis of Algorithms</span>
-                        <span>Data Intensive Computing</span>
-                        <span>Machine Learning</span>
-                        <span>Data Structures</span>
-                        <span>Computer Security</span>
-                        <span>Operating Systems</span>
-                        <span>Networks</span>
-                        <span>Data Models and Query Languages</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="edu-card bachelors">
-                <div class="edu-badge-large">🎓</div>
-                <div class="edu-status">Completed</div>
-                <h3>Bachelor of Technology</h3>
-                <h4>Computer Science and Engineering</h4>
-                <p class="edu-school">SASTRA Deemed to be University, India</p>
-                <div class="edu-meta-row">
-                    <span class="date-badge">May 2024</span>
-                </div>
-                <div class="coursework">
-                    <h5>Key Coursework</h5>
-                    <div class="course-chips">
-                        <span>OOPS</span>
-                        <span>Data Structures and Algorithms</span>
-                        <span>Cloud Computing</span>
-                        <span>Embedded Computing and IoT</span>
-                        <span>Computer Networks</span>
-                        <span>Internet Programming</span>
-                        <span>Database Management Systems</span>
-                        <span>ML and Optimization</span>
-                        <span>Computer Organization</span>
-                        <span>Operating Systems</span>
-                    </div>
-                </div>
-            </div>
-
-            <a href="#projects" class="scroll-down-btn">
-                <span>Projects</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M12 5v14M5 12l7 7 7-7" />
-                </svg>
-            </a>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="projects-section" id="projects">
-        <div class="section-header">
-            <span class="section-tag">// PROJECTS</span>
-            <h2>Things I've Built</h2>
-            <p class="section-subtitle">From database engines to AI agents — 12+ projects</p>
-        </div>
-
-        <!-- Featured Projects -->
-        <div class="projects-featured">
-            <article class="project-card featured-large">
-                <div class="project-visual">
-                    <div class="graph-diagram">
-                        <div class="graph-node">👤 Speaker</div>
-                        <div class="graph-edge"></div>
-                        <div class="graph-node">📝 Topic</div>
-                        <div class="graph-edge"></div>
-                        <div class="graph-node">✅ Action</div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">GraphRAG + LLMs</span>
-                        <span class="project-year">January 2026</span>
-                    </div>
-                    <h3>LexiGraph Meeting Intelligence</h3>
-                    <p class="project-subtitle">Knowledge Graph-Powered Meeting Analysis</p>
-                    <p>Designed a GraphRAG-based retrieval system modeling speakers, entities, topics, and action items
-                        as a knowledge graph to support long-context reasoning across meeting transcripts. Integrated
-                        LLMs for summarization, QA, and action extraction using graph-aware retrieval to reduce
-                        hallucinations and improve multi-turn consistency. Built NLP pipelines for transcript
-                        segmentation and entity extraction.</p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>Neo4j</span>
-                        <span>LangChain</span>
-                        <span>GraphRAG</span>
-                        <span>NLP</span>
-                        <span>Streamlit</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card featured-large">
-                <div class="project-visual db-visual">
-                    <div class="db-diagram">
-                        <span class="db-icon">🗃️</span>
-                        <span class="db-text">B+ Tree</span>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Database Systems</span>
-                        <span class="project-year">Fall 2025</span>
-                    </div>
-                    <h3>Taco-DB</h3>
-                    <p class="project-subtitle">Relational Database Engine from Scratch</p>
-                    <p>Built a mini DBMS with heap-file storage, page layouts, and buffer manager (pin/unpin).
-                        Implemented external merge sort and B+ Tree index with split/merge. Added iterator-based
-                        operators for scan, select, project, sort, hash join, merge join, and INLJ.</p>
-                    <div class="project-tech">
-                        <span>C++17</span>
-                        <span>B+ Trees</span>
-                        <span>Buffer Mgmt</span>
-                        <span>Query Processing</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card featured-large">
-                <div class="project-visual ai-visual">
-                    <div class="agent-flow">
-                        <div class="agent-node">🤖 Coder</div>
-                        <div class="agent-arrow">→</div>
-                        <div class="agent-node">🧪 Tester</div>
-                        <div class="agent-arrow">→</div>
-                        <div class="agent-node">📝 Reviewer</div>
-                    </div>
-                </div>
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">AI Agents</span>
-                        <span class="project-year">Summer 2025</span>
-                    </div>
-                    <h3>DevFlow.AI</h3>
-                    <p class="project-subtitle">Local AI Agent Framework for Software Tasks</p>
-                    <p>Built a Streamlit platform with CrewAI agents (Groq-hosted Mistral) to automate coding, testing,
-                        review, and documentation. Features single-prompt multi-step runs with comprehensive logs and
-                        guardrails.</p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>CrewAI</span>
-                        <span>Streamlit</span>
-                        <span>Groq</span>
-                        <span>Mistral</span>
-                    </div>
-                </div>
-            </article>
-        </div>
-
-        <!-- Systems & Infrastructure Projects -->
-        <h3 class="project-category-title">🔧 Systems & Infrastructure</h3>
-        <div class="projects-grid">
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Operating Systems</span>
-                        <span class="project-year">Spring 2025</span>
-                    </div>
-                    <h3>Thread Scheduling in Pintos</h3>
-                    <p>Designed and implemented a priority-based scheduler with sleep/wake functionality using timer
-                        interrupts. Developed priority donation to resolve inversion and completed synchronization
-                        primitives including semaphores, locks, and condition variables.</p>
-                    <div class="project-tech">
-                        <span>C</span>
-                        <span>Pintos</span>
-                        <span>Multithreading</span>
-                        <span>Synchronization</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Hardware Design</span>
-                        <span class="project-year">Spring 2025</span>
-                    </div>
-                    <h3>16-bit Processor on FPGA</h3>
-                    <p>Designed and implemented a custom 16-bit processor using Verilog and deployed it on a Basys3 FPGA
-                        board. Developed modules including ALU, instruction memory, with support for arithmetic,
-                        branching, and memory access instructions.</p>
-                    <div class="project-tech">
-                        <span>Verilog</span>
-                        <span>AMD Vivado</span>
-                        <span>FPGA</span>
-                        <span>Digital Design</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Networking</span>
-                        <span class="project-year">April 2025</span>
-                    </div>
-                    <h3>NS-3 Network Simulation</h3>
-                    <p>Simulated and analyzed network behavior using NS-3. Conducted experiments with TCP/UDP traffic,
-                        WiFi mobility models, and throughput measurement. Captured packet-level data using Wireshark and
-                        generated performance graphs with Gnuplot.</p>
-                    <div class="project-tech">
-                        <span>C++</span>
-                        <span>NS-3</span>
-                        <span>Wireshark</span>
-                        <span>Gnuplot</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Networking</span>
-                        <span class="project-year">Spring 2025</span>
-                    </div>
-                    <h3>Multi-Client Chat Application</h3>
-                    <p>Developed a concurrent text-based chat application using TCP sockets. Implemented login/logout,
-                        broadcast messaging, private messaging, user blocking, message buffering, and exception handling
-                        with multiple simultaneous clients.</p>
-                    <div class="project-tech">
-                        <span>C++</span>
-                        <span>Socket Programming</span>
-                        <span>TCP</span>
-                        <span>Concurrency</span>
-                    </div>
-                </div>
-            </article>
-        </div>
-
-        <!-- ML & AI Projects -->
-        <h3 class="project-category-title">🤖 Machine Learning & AI</h3>
-        <div class="projects-grid">
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Recommendation Systems</span>
-                        <span class="project-year">Fall 2024</span>
-                    </div>
-                    <h3>Sustainable Tourism Recommender</h3>
-                    <p>Built a recommendation system using Google Maps Popular Times data (200+ locations) to generate
-                        optimized travel itineraries. Integrated Gradient Boosting and clustering to predict crowd
-                        levels, improving itinerary adjustment speed by 60% with Ball Tree search.</p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>Gradient Boosting</span>
-                        <span>Clustering</span>
-                        <span>Google Maps API</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Deep Learning</span>
-                        <span class="project-year">Fall 2024</span>
-                    </div>
-                    <h3>ML Projects Portfolio</h3>
-                    <p>Implemented regression and classification models on Diabetes, Iris, Breast Cancer datasets
-                        achieving 85-95% accuracy. Built ANN, DNN, CNN models on MNIST and CelebA with up to 90%
-                        accuracy using CUDA training.</p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>PyTorch</span>
-                        <span>CUDA</span>
-                        <span>Scikit-Learn</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">IoT + Computer Vision</span>
-                        <span class="project-year">Spring 2023</span>
-                    </div>
-                    <h3>Face Recognition Surveillance</h3>
-                    <p>Implemented real-time surveillance on ESP32-CAM with face recognition authentication, training a
-                        custom CNN and integrating YOLO for intruder detection. Built a companion mobile app with live
-                        video streaming and instant alerts.</p>
-                    <div class="project-tech">
-                        <span>Python</span>
-                        <span>C</span>
-                        <span>CNN</span>
-                        <span>YOLO</span>
-                        <span>ESP32</span>
-                    </div>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Full Stack + ML</span>
-                        <span class="project-year">Spring 2025</span>
-                    </div>
-                    <h3>TPCDS Customer Analytics</h3>
-                    <p>Modeled TPC-DS retail schema to BCNF; added triggers, stored procedures, and targeted indexing to
-                        reduce heavy-query time by up to 90%. Built a Next.js dashboard for churn signals visualization.
+            <div class="card about-card">
+                <h2 class="card-label">About</h2>
+                <div class="about-prose">
+                    <p>
+                        Software and data engineer with a CS master's from the University at Buffalo. I build financial
+                        data platforms, ingestion pipelines, and full-stack backend systems for investment operations.
                     </p>
-                    <div class="project-tech">
-                        <span>PostgreSQL</span>
-                        <span>Next.js</span>
-                        <span>Vercel</span>
-                        <span>SQL</span>
-                    </div>
-                </div>
-            </article>
-        </div>
-
-        <!-- Other Projects -->
-        <h3 class="project-category-title">🛠️ Tools & Automation</h3>
-        <div class="projects-grid">
-            <article class="project-card">
-                <div class="project-info">
-                    <div class="project-meta">
-                        <span class="project-type">Automation</span>
-                        <span class="project-year">Feb 2025</span>
-                    </div>
-                    <h3>Automated Handoff Workflow</h3>
-                    <p>Developed a Google Apps Script that triggers on calendar event creation, creates a Drive folder,
-                        shares it with participants, formats response data into a PDF, and sends notifications to all
-                        parties.</p>
-                    <div class="project-tech">
-                        <span>Google Apps Script</span>
-                        <span>Google Calendar API</span>
-                        <span>Drive API</span>
-                    </div>
-                </div>
-            </article>
-        </div>
-
-        <a href="#research" class="scroll-down-btn">
-            <span>Research</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12l7 7 7-7" />
-            </svg>
-        </a>
-    </section>
-
-    <!-- Research & Certifications Section -->
-    <section class="research-section" id="research">
-        <div class="section-header">
-            <span class="section-tag">// RESEARCH & CERTIFICATIONS</span>
-            <h2>Academic Contributions</h2>
-            <p class="section-subtitle">Published work and professional credentials</p>
-        </div>
-
-        <div class="research-grid">
-            <div class="research-card publication">
-                <div class="pub-icon">📄</div>
-                <div class="pub-type">Research Publication</div>
-                <h3>Edge Computing Solutions to Support Computation Offloading for IoT Applications</h3>
-                <div class="pub-venue">
-                    <strong>Presented at:</strong> 7th International Symposium on Intelligent Systems Technologies and
-                    Applications (ISTA '23)
-                </div>
-                <div class="pub-publisher">
-                    <strong>Published in:</strong> IOS Press, April 2024
-                </div>
-                <p class="pub-abstract">Research on optimizing computation offloading strategies for IoT devices using
-                    edge computing paradigms to reduce latency and improve system efficiency.</p>
-            </div>
-
-            <div class="cert-card">
-                <div class="cert-badge">
-                    <span class="cert-icon">🏅</span>
-                    <span class="cert-provider">DeepLearning.AI & AWS</span>
-                </div>
-                <h3>Generative AI with LLMs</h3>
-                <div class="cert-details">
-                    <p>Built LLM applications with transformers; applied prompt design (zero-/few-shot,
-                        self-consistency) and designed RAG pipelines with chunking, embeddings, vector search and
-                        re-ranking.</p>
-                    <p>Implemented parameter-efficient fine-tuning (LoRA/QLoRA) and deployed inference on AWS SageMaker.
+                    <p>
+                        Right now, I work mostly in Python, SQL, Azure PostgreSQL, FastAPI, and TypeScript/Next.js. A
+                        lot of my day-to-day is designing relational data models, wiring up integrations across
+                        accounting, CRM, and enterprise systems like Sage Intacct, Dynamics 365, and Microsoft Graph,
+                        and building the internal platforms that finance and investment teams rely on for quarterly
+                        reporting, project financing, and investor relations while significantly reducing operational
+                        costs and freeing up investment and legal teams to focus on higher value deal work.
+                    </p>
+                    <p>
+                        A big part of my work is turning messy, unstructured financial data into structured, auditable
+                        records, from parsing Excel models and legal PDFs against underwriting criteria with exact cell
+                        and page traceability to automating workflows from emails and call transcripts. On the
+                        infrastructure side, I build the guardrails that keep production systems trustworthy, including
+                        cost and latency observability, evaluation harnesses, granular access controls, and audit
+                        logging.
+                    </p>
+                    <p>
+                        I also genuinely enjoy working closely with people across the business, translating
+                        requirements from finance and investment teams into practical tools and ramping up quickly
+                        with new groups. Above all, I believe in full ownership: if I build something, I stand behind
+                        it, celebrating the wins and stepping up immediately to fix mistakes.
+                    </p>
+                    <p>
+                        Outside of my current role, my background spans NL2SQL, RAG and multi-agent LLM pipelines,
+                        database engines, and distributed systems. I'm always interested in financial data engineering,
+                        and software engineering roles where the focus is on building data systems and software that
+                        actually hold up in production, not just in demos.
                     </p>
                 </div>
-                <div class="cert-skills">
-                    <span>Transformers</span>
-                    <span>RAG</span>
-                    <span>LoRA/QLoRA</span>
-                    <span>SageMaker</span>
-                </div>
-                <a href="https://www.coursera.org/account/accomplishments/verify/JSIE8LSRY90Z" target="_blank"
-                    class="verify-link">
-                    🔗 Verify Certificate
-                </a>
             </div>
-        </div>
+        </section>
 
-        <a href="#achievements" class="scroll-down-btn">
-            <span>Achievements</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12l7 7 7-7" />
-            </svg>
-        </a>
-    </section>
+        <!-- Experience -->
+        <section class="section" id="experience">
+            <div class="section-head">
+                <h2>Experience</h2>
+            </div>
 
-    <!-- Achievements Section -->
-    <section class="achievements-section" id="achievements">
-        <div class="section-header">
-            <span class="section-tag">// ACHIEVEMENTS & LEADERSHIP</span>
-            <h2>Beyond Technical Skills</h2>
-            <p class="section-subtitle">Competitions, leadership roles, and recognition</p>
-        </div>
-
-        <div class="achievements-grid">
-            <div class="achievement-group">
-                <h3 class="group-title">🏆 Achievements</h3>
-                <div class="achievement-cards">
-                    <div class="achievement-card">
-                        <div class="achievement-icon">🇮🇳</div>
-                        <div class="achievement-content">
-                            <h4>Smart India Hackathon 2023</h4>
-                            <p>Selected to represent SASTRA University at the National Hackathon organized by the Indian
-                                Government.</p>
+            <div class="experience-list">
+                <!-- Excelsior Energy Capital -->
+                <article class="card exp-item">
+                    <div class="exp-header">
+                        <div class="exp-title-group">
+                            <h3>Excelsior Energy Capital</h3>
+                            <p class="exp-role">Software Engineer - AI · Contract via Dream Portal Studio</p>
+                        </div>
+                        <div class="exp-date-group">
+                            <span class="mono-meta">May 2026 – Present</span>
+                            <span class="exp-loc">Remote</span>
                         </div>
                     </div>
-                    <div class="achievement-card">
-                        <div class="achievement-icon">🔢</div>
-                        <div class="achievement-content">
-                            <h4>Ramanujan Mathematics Contest</h4>
-                            <p>Qualified for National Level in the Ramanujan Contest, an inter-level exam conducted by
-                                AMTI.</p>
+
+                    <p class="exp-summary">
+                        Lead full-stack and financial data engineer on the firm's internal operating platform and two
+                        production AI products serving investment, finance, investor relations, and legal teams. I
+                        partner directly with stakeholders across the business to turn unstructured financial models,
+                        legal contracts, emails, and operational records into structured, auditable systems—automating
+                        repetitive workflows to reduce operational costs and free up teams for higher-value deal work.
+                    </p>
+
+                    <ul class="exp-bullets exp-bullets-3col">
+                        <li>
+                            <strong>Core Financial Operating Platform:</strong> Built and shipped the core architecture
+                            across investor relations, fund execution, project financing, accounting, and asset
+                            management, supporting monthly versioned releases used daily by the firm and an affiliated
+                            developer.
+                        </li>
+                        <li>
+                            <strong>Deal Diligence &amp; Data Lineage:</strong> Led platform and ingestion
+                            engineering on a deal diligence dashboard that parses Excel financial models and legal PDFs
+                            from SharePoint, validates them against underwriting and LPA criteria, enforces exact cell-
+                            and page-level citations for every finding, and tracks how assumptions evolve across
+                            investment committee stages.
+                        </li>
+                        <li>
+                            <strong>Investor Relations Workspace:</strong> Built a read-only Dynamics 365 sync for
+                            contacts and companies, an investor request board that replaced manual Smartsheet trackers,
+                            a quarterly reporting tracker with sign-off workflows, and a daily AI sweep that converts
+                            inbox emails into draft requests while learning from team rejections.
+                        </li>
+                        <li>
+                            <strong>Project Financing Tracker:</strong> Engineered an automated tracker that ingests a
+                            shared mailbox and call transcripts via Microsoft Graph, proposes updates to term sheets,
+                            key dates, and counterparties, applies safe updates automatically with one-click undo, and
+                            sends a weekly digest of changes.
+                        </li>
+                        <li>
+                            <strong>Meeting Intelligence Pipeline:</strong> Built an automated pipeline that transforms
+                            Fireflies call transcripts into structured decisions, action items, and per-meeting
+                            summaries, paired with streaming Q&amp;A across meeting series to power personalized daily
+                            briefings.
+                        </li>
+                        <li>
+                            <strong>Tax Research Assistant (RAG):</strong> Developed a retrieval-augmented research
+                            tool over Title 26 and Treasury Regulations (26 CFR Parts 1 and 301) featuring exact
+                            citation lookup, support for team-uploaded reference material, and an evaluation harness of
+                            scored test cases.
+                        </li>
+                        <li>
+                            <strong>AI Observability &amp; Platform Reliability:</strong> Architected a centralized
+                            model gateway that logs per-feature cost, token usage, latency, and success rates, backed
+                            by an internal dashboard tracking spend, reliability, and hours saved alongside a health
+                            monitor for scheduled jobs and database load.
+                        </li>
+                        <li>
+                            <strong>Security, Access Control &amp; Model Governance:</strong> Implemented page-level
+                            access control with per-person grants and audit logging over LP-sensitive data, conducted a
+                            security findings audit, and led three model tier migrations using an A/B evaluation
+                            harness to benchmark extraction quality.
+                        </li>
+                        <li>
+                            <strong>Enterprise Financial Integrations:</strong> Integrated multi-source financial and
+                            operational data across Sage Intacct, Dynamics 365, Microsoft Graph (mail, calendar,
+                            SharePoint), Fireflies, Smartsheet, and Azure Document Intelligence.
+                        </li>
+                    </ul>
+
+                    <div class="tag-row">
+                        <span class="tag">Python</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">Azure PostgreSQL</span>
+                        <span class="tag">Microsoft Azure (App Service, Blob Storage, Document Intelligence, Entra ID SSO)</span>
+                        <span class="tag">RAG / LLM Agents</span>
+                        <span class="tag">Microsoft Graph API</span>
+                    </div>
+                </article>
+
+                <!-- Securden -->
+                <article class="card exp-item">
+                    <div class="exp-header">
+                        <div class="exp-title-group">
+                            <h3>Securden, Inc.</h3>
+                            <p class="exp-role">Software Development Engineer Intern</p>
+                        </div>
+                        <div class="exp-date-group">
+                            <span class="mono-meta">Jan – May 2024</span>
+                            <span class="exp-loc">Chennai, India</span>
                         </div>
                     </div>
-                    <div class="achievement-card">
-                        <div class="achievement-icon">📖</div>
-                        <div class="achievement-content">
-                            <h4>MaRRS International Spelling Bee</h4>
-                            <p>Made it to the National level in 7th grade, showcasing early academic excellence.</p>
-                        </div>
+
+                    <ul class="exp-bullets exp-bullets-2col">
+                        <li>
+                            <strong>Multi-Language RAG Chatbot:</strong> Built a multi-language customer support
+                            chatbot using Retrieval-Augmented Generation, improving contextual accuracy across
+                            languages.
+                        </li>
+                        <li>
+                            <strong>RAG Pipeline Architecture:</strong> Designed LangChain and LlamaIndex pipelines
+                            with persistent local and cloud vector stores, cutting startup retrieval delays from
+                            minutes to seconds.
+                        </li>
+                        <li>
+                            <strong>LLM Benchmarking (+8% Relevancy):</strong> Benchmarked GPT-3.5 and Mistral-7B on
+                            AWS GPU instances, raising evaluated answer relevancy by 8% while mapping latency and cost
+                            trade-offs for enterprise deployment.
+                        </li>
+                        <li>
+                            <strong>NL2SQL Internal Tool:</strong> Built an internal natural-language-to-SQL assistant
+                            on PostgreSQL so teams could query operational data directly, significantly reducing manual
+                            reporting overhead.
+                        </li>
+                    </ul>
+
+                    <div class="tag-row">
+                        <span class="tag">Python</span>
+                        <span class="tag">Django</span>
+                        <span class="tag">LangChain</span>
+                        <span class="tag">LlamaIndex</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">AWS</span>
                     </div>
-                    <div class="achievement-card">
-                        <div class="achievement-icon">🥉</div>
-                        <div class="achievement-content">
-                            <h4>College Quiz Championship</h4>
-                            <p>Awarded Third Place at the college level quiz championship.</p>
-                        </div>
-                    </div>
-                </div>
+                </article>
             </div>
+        </section>
 
-            <div class="leadership-group">
-                <h3 class="group-title">👔 Leadership & Responsibilities</h3>
-                <div class="leadership-cards">
-                    <div class="leadership-card">
-                        <div class="leadership-badge">Lead</div>
-                        <h4>Graphic Designing Lead</h4>
-                        <p>Association of Computer Engineers, SASTRA University</p>
-                        <span class="leadership-period">2022-23</span>
-                    </div>
-                    <div class="leadership-card">
-                        <div class="leadership-badge">Core</div>
-                        <h4>Core Committee Member</h4>
-                        <p>ACE - Organized './a.out' and 'Yet Another Coding Contest' for ACE 2k22</p>
-                        <span class="leadership-period">2022</span>
-                    </div>
-                    <div class="leadership-card">
-                        <div class="leadership-badge">Member</div>
-                        <h4>Ramanujan Mathematical Society</h4>
-                        <p>Active and lifetime member of the National Math Society.</p>
-                        <span class="leadership-period">Lifetime</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <a href="#beyond" class="scroll-down-btn">
-            <span>Beyond Code</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12l7 7 7-7" />
-            </svg>
-        </a>
-    </section>
-
-    <!-- Beyond Code Section -->
-    <section class="beyond-section" id="beyond">
-        <div class="section-header">
-            <span class="section-tag">// BEYOND_CODE</span>
-            <h2>When I'm Not Coding</h2>
-            <p class="section-subtitle">The human behind the commits</p>
-        </div>
-
-        <div class="beyond-grid">
-            <div class="hobby-card">
-                <div class="hobby-icon">🎨</div>
-                <h3>Graphic Design & Video Editing</h3>
-                <p>Lead Graphic Designer at ACE 2022-23. I love creating visual content that tells a story — from event
-                    posters to promotional videos.</p>
-            </div>
-
-            <div class="hobby-card">
-                <div class="hobby-icon">⚽</div>
-                <h3>Sports Enthusiast</h3>
-                <p>I play cricket, soccer, and badminton casually. I follow soccer, cricket, football, basketball, F1,
-                    and tennis religiously!</p>
-            </div>
-
-            <div class="hobby-card">
-                <div class="hobby-icon">🏔️</div>
-                <h3>Travel & Photography</h3>
-                <p>I love going on trips and hikes to explore waterfalls and mountains. Photography is my way of
-                    capturing these beautiful moments.</p>
-            </div>
-
-            <div class="hobby-card">
-                <div class="hobby-icon">📚</div>
-                <h3>Continuous Learning</h3>
-                <p>Always exploring new technologies, reading research papers, and taking courses to stay at the cutting
-                    edge.</p>
-            </div>
-        </div>
-
-        <a href="#connect" class="scroll-down-btn">
-            <span>Connect</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 5v14M5 12l7 7 7-7" />
-            </svg>
-        </a>
-    </section>
-
-    <!-- Connect Section -->
-    <section class="connect-section" id="connect">
-        <div class="connect-content">
-            <span class="section-tag">// LET'S_CONNECT</span>
-            <h2>Ready to build something<br><span class="highlight">exceptional</span> together?</h2>
-            <p class="connect-text">I'm actively seeking full-time Software Engineering and AI/ML roles. If you're
-                looking for someone who ships clean code and thinks deeply about systems, let's talk.</p>
-
-            <div class="connect-grid">
-                <a href="mailto:keshavnarayan1702@gmail.com" class="connect-card">
-                    <span class="connect-icon">📧</span>
-                    <div class="connect-info">
-                        <span class="connect-label">Email</span>
-                        <span class="connect-value">keshavnarayan1702@gmail.com</span>
-                    </div>
-                </a>
-                <a href="https://linkedin.com/in/keshavnarayan1702/" target="_blank" class="connect-card">
-                    <span class="connect-icon">💼</span>
-                    <div class="connect-info">
-                        <span class="connect-label">LinkedIn</span>
-                        <span class="connect-value">/in/keshavnarayan1702</span>
-                    </div>
-                </a>
-                <a href="https://github.com/keshav2862" target="_blank" class="connect-card">
-                    <span class="connect-icon">💻</span>
-                    <div class="connect-info">
-                        <span class="connect-label">GitHub</span>
-                        <span class="connect-value">@keshav2862</span>
-                    </div>
-                </a>
-                <div class="connect-card location">
-                    <span class="connect-icon">📍</span>
-                    <div class="connect-info">
-                        <span class="connect-label">Location</span>
-                        <span class="connect-value">Seattle, WA 98121</span>
-                    </div>
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <div class="section-head section-head-row">
+                <h2>Projects</h2>
+                <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+                    <button type="button" class="filter-tab active" data-filter="featured" role="tab"
+                        aria-selected="true">Featured</button>
+                    <button type="button" class="filter-tab" data-filter="ai" role="tab"
+                        aria-selected="false">AI &amp; ML</button>
+                    <button type="button" class="filter-tab" data-filter="systems" role="tab"
+                        aria-selected="false">Systems</button>
+                    <button type="button" class="filter-tab" data-filter="all" role="tab"
+                        aria-selected="false">All (12)</button>
                 </div>
             </div>
 
-            <a href="mailto:keshavnarayan1702@gmail.com" class="btn-primary">
-                <span>Say Hello</span>
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-            </a>
-        </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Featured 1 -->
+                <article class="project-card" data-category="featured ai">
+                    <div class="project-top">
+                        <div>
+                            <h3>LexiGraph Meeting Intelligence</h3>
+                            <p class="project-sub">GraphRAG + LLMs</p>
+                        </div>
+                        <span class="mono-meta">Jan 2026</span>
+                    </div>
+                    <p class="project-desc">
+                        GraphRAG retrieval system modeling speakers, entities, topics, and action items in Neo4j for
+                        long-context reasoning over meeting transcripts. Combines graph-aware retrieval with LLM
+                        summarization and QA to reduce hallucinations and improve multi-turn consistency.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Python</span>
+                        <span class="tag">Neo4j</span>
+                        <span class="tag">LangChain</span>
+                        <span class="tag">GraphRAG</span>
+                        <span class="tag">Streamlit</span>
+                    </div>
+                </article>
 
-        <footer class="footer-minimal">
-            <p>Designed & Built by <strong>Keshav Narayan Srinivasan</strong> with <strong>Google Antigravity😉</strong>
-                © 2026</p>
+                <!-- Featured 2 -->
+                <article class="project-card" data-category="featured ai">
+                    <div class="project-top">
+                        <div>
+                            <h3>DevFlow.AI</h3>
+                            <p class="project-sub">Multi-Agent Software Framework</p>
+                        </div>
+                        <span class="mono-meta">Summer 2025</span>
+                    </div>
+                    <p class="project-desc">
+                        Streamlit platform orchestrating CrewAI agents (Coder, Tester, Reviewer, Docs) powered by
+                        Groq-hosted Mistral to automate single-prompt, multi-step software tasks with structured logs
+                        and guardrails.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Python</span>
+                        <span class="tag">CrewAI</span>
+                        <span class="tag">Streamlit</span>
+                        <span class="tag">Groq</span>
+                        <span class="tag">Mistral</span>
+                    </div>
+                </article>
+
+                <!-- Featured 3 -->
+                <article class="project-card" data-category="featured systems">
+                    <div class="project-top">
+                        <div>
+                            <h3>Taco-DB</h3>
+                            <p class="project-sub">Relational Database Engine from Scratch</p>
+                        </div>
+                        <span class="mono-meta">Fall 2025</span>
+                    </div>
+                    <p class="project-desc">
+                        Built a relational DBMS in C++17 featuring heap-file storage, slotted page layouts, a pin/unpin
+                        buffer manager, external merge sort, B+ Tree indexing with split/merge, and iterator operators
+                        for scan, select, project, hash join, merge join, and index nested-loop join.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">C++17</span>
+                        <span class="tag">B+ Trees</span>
+                        <span class="tag">Buffer Management</span>
+                        <span class="tag">Query Processing</span>
+                    </div>
+                </article>
+
+                <!-- Additional Projects -->
+                <article class="project-card" data-category="systems">
+                    <div class="project-top">
+                        <div>
+                            <h3>Thread Scheduling in Pintos</h3>
+                            <p class="project-sub">Operating Systems</p>
+                        </div>
+                        <span class="mono-meta">Spring 2025</span>
+                    </div>
+                    <p class="project-desc">
+                        Implemented a priority-based kernel thread scheduler with timer-interrupt sleep/wake, priority
+                        donation to resolve priority inversion, and synchronization primitives (semaphores, locks,
+                        condition variables).
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">C</span>
+                        <span class="tag">Pintos</span>
+                        <span class="tag">Multithreading</span>
+                        <span class="tag">Synchronization</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="systems ai">
+                    <div class="project-top">
+                        <div>
+                            <h3>TPC-DS Customer Analytics</h3>
+                            <p class="project-sub">Full Stack + Database Optimization</p>
+                        </div>
+                        <span class="mono-meta">Spring 2025</span>
+                    </div>
+                    <p class="project-desc">
+                        Normalized the TPC-DS retail schema to BCNF and added triggers, stored procedures, and targeted
+                        indexing to cut heavy analytical query latency by up to 90%, paired with a Next.js churn
+                        analytics dashboard.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">SQL</span>
+                        <span class="tag">Vercel</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="systems">
+                    <div class="project-top">
+                        <div>
+                            <h3>16-bit Processor on FPGA</h3>
+                            <p class="project-sub">Hardware Design</p>
+                        </div>
+                        <span class="mono-meta">Spring 2025</span>
+                    </div>
+                    <p class="project-desc">
+                        Designed a custom 16-bit CPU in Verilog and deployed it on a Basys3 FPGA, implementing the ALU,
+                        instruction memory, and control paths for arithmetic, branching, and memory operations.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Verilog</span>
+                        <span class="tag">AMD Vivado</span>
+                        <span class="tag">FPGA</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="systems">
+                    <div class="project-top">
+                        <div>
+                            <h3>Multi-Client Chat Application</h3>
+                            <p class="project-sub">Networking &amp; Concurrency</p>
+                        </div>
+                        <span class="mono-meta">Spring 2025</span>
+                    </div>
+                    <p class="project-desc">
+                        Concurrent TCP socket server and client supporting login/logout, broadcast and private
+                        messaging, user blocking, offline message buffering, and exception handling across simultaneous
+                        clients.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">C++</span>
+                        <span class="tag">TCP Sockets</span>
+                        <span class="tag">Concurrency</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="systems">
+                    <div class="project-top">
+                        <div>
+                            <h3>NS-3 Network Simulation</h3>
+                            <p class="project-sub">Networking</p>
+                        </div>
+                        <span class="mono-meta">Apr 2025</span>
+                    </div>
+                    <p class="project-desc">
+                        Simulated TCP/UDP traffic and WiFi mobility models in NS-3 to evaluate throughput under varying
+                        topologies, inspecting packet traces in Wireshark and plotting metrics with Gnuplot.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">C++</span>
+                        <span class="tag">NS-3</span>
+                        <span class="tag">Wireshark</span>
+                        <span class="tag">Gnuplot</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai">
+                    <div class="project-top">
+                        <div>
+                            <h3>Sustainable Tourism Recommender</h3>
+                            <p class="project-sub">Recommendation Systems</p>
+                        </div>
+                        <span class="mono-meta">Fall 2024</span>
+                    </div>
+                    <p class="project-desc">
+                        Itinerary optimizer over 200+ locations using Google Maps Popular Times data, Gradient
+                        Boosting, and clustering to predict crowd levels, speeding itinerary adjustments by 60% with
+                        Ball Tree search.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Python</span>
+                        <span class="tag">Gradient Boosting</span>
+                        <span class="tag">Clustering</span>
+                        <span class="tag">Google Maps API</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai">
+                    <div class="project-top">
+                        <div>
+                            <h3>Deep Learning &amp; ML Benchmarks</h3>
+                            <p class="project-sub">Machine Learning</p>
+                        </div>
+                        <span class="mono-meta">Fall 2024</span>
+                    </div>
+                    <p class="project-desc">
+                        Built regression, classification, ANN, DNN, and CNN architectures on Diabetes, Iris, Breast
+                        Cancer, MNIST, and CelebA datasets using CUDA-accelerated PyTorch training (85–95% accuracy).
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Python</span>
+                        <span class="tag">PyTorch</span>
+                        <span class="tag">CUDA</span>
+                        <span class="tag">Scikit-Learn</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="ai">
+                    <div class="project-top">
+                        <div>
+                            <h3>Face Recognition Surveillance</h3>
+                            <p class="project-sub">IoT + Computer Vision</p>
+                        </div>
+                        <span class="mono-meta">Spring 2023</span>
+                    </div>
+                    <p class="project-desc">
+                        Real-time ESP32-CAM surveillance integrating a custom CNN for face authentication and YOLO for
+                        intruder detection, paired with a companion mobile app for live streaming and instant alerts.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Python</span>
+                        <span class="tag">C</span>
+                        <span class="tag">CNN</span>
+                        <span class="tag">YOLO</span>
+                        <span class="tag">ESP32</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="systems">
+                    <div class="project-top">
+                        <div>
+                            <h3>Automated Handoff Workflow</h3>
+                            <p class="project-sub">Workflow Automation</p>
+                        </div>
+                        <span class="mono-meta">Feb 2025</span>
+                    </div>
+                    <p class="project-desc">
+                        Google Apps Script triggered on calendar events to provision shared Drive folders, export
+                        formatted PDFs from structured responses, and notify stakeholders automatically.
+                    </p>
+                    <div class="tag-row">
+                        <span class="tag">Google Apps Script</span>
+                        <span class="tag">Calendar API</span>
+                        <span class="tag">Drive API</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="projects-footer" id="projectsFooter">
+                <button type="button" class="text-btn" id="showAllProjectsBtn">Show all 12 projects →</button>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <div class="section-head">
+                <h2>Skills</h2>
+            </div>
+
+            <div class="skills-table">
+                <div class="skills-row">
+                    <span class="skills-group">AI &amp; LLMs</span>
+                    <div class="skills-values">
+                        Large Language Models (LLMs), Claude / Anthropic API, AI Agents, Retrieval-Augmented Generation
+                        (RAG), LLM Evaluation, Prompt Engineering, LangChain, LlamaIndex, PyTorch, TensorFlow
+                    </div>
+                </div>
+                <div class="skills-row">
+                    <span class="skills-group">Backend &amp; Data</span>
+                    <div class="skills-values">
+                        Python, FastAPI, PostgreSQL, REST APIs, Data Pipelines, Scheduled Jobs, SQL, Django, Neo4j
+                    </div>
+                </div>
+                <div class="skills-row">
+                    <span class="skills-group">Frontend</span>
+                    <div class="skills-values">
+                        TypeScript, Next.js, React, JavaScript
+                    </div>
+                </div>
+                <div class="skills-row">
+                    <span class="skills-group">Cloud &amp; Infra</span>
+                    <div class="skills-values">
+                        Microsoft Azure (App Service, PostgreSQL, Blob Storage, Document Intelligence, Entra ID SSO),
+                        AWS, Docker, Git
+                    </div>
+                </div>
+                <div class="skills-row">
+                    <span class="skills-group">Integrations</span>
+                    <div class="skills-values">
+                        Microsoft Graph API, Dynamics 365 / Dataverse, Sage Intacct, Fireflies, Smartsheet, SharePoint
+                    </div>
+                </div>
+                <div class="skills-row">
+                    <span class="skills-group">Systems &amp; Core</span>
+                    <div class="skills-values">
+                        C++, C, Scikit-Learn, Pandas, NumPy, Operating Systems, Database Internals
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Research -->
+        <section class="section" id="education">
+            <div class="section-head">
+                <h2>Education &amp; Research</h2>
+            </div>
+
+            <div class="edu-research-grid">
+                <div class="card edu-card">
+                    <h3 class="card-label">Education</h3>
+                    <div class="edu-list">
+                        <div class="edu-item">
+                            <div class="edu-top">
+                                <div>
+                                    <h4>University at Buffalo, State University of New York</h4>
+                                    <p class="edu-degree">M.S. in Computer Science and Engineering · GPA 3.57 / 4.0</p>
+                                </div>
+                                <span class="mono-meta">Dec 2025</span>
+                            </div>
+                            <p class="edu-note">
+                                Coursework: Algorithms, Data Intensive Computing, Machine Learning, Computer Security,
+                                Operating Systems, Computer Networks, Data Models &amp; Query Languages.
+                            </p>
+                        </div>
+
+                        <div class="edu-item">
+                            <div class="edu-top">
+                                <div>
+                                    <h4>SASTRA Deemed to be University, India</h4>
+                                    <p class="edu-degree">B.Tech in Computer Science and Engineering</p>
+                                </div>
+                                <span class="mono-meta">May 2024</span>
+                            </div>
+                            <p class="edu-note">
+                                Coursework: Data Structures &amp; Algorithms, Cloud Computing, Database Management
+                                Systems, ML &amp; Optimization, Operating Systems, Computer Networks, Embedded
+                                Computing &amp; IoT.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="credentials-stack">
+                    <div class="card credential-item">
+                        <div class="credential-top">
+                            <span class="credential-kicker">Publication</span>
+                            <span class="mono-meta">Apr 2024</span>
+                        </div>
+                        <h4>Edge Computing Solutions to Support Computation Offloading for IoT Applications</h4>
+                        <p class="credential-meta">
+                            Presented at 7th International Symposium on Intelligent Systems Technologies and
+                            Applications (ISTA '23) · Published in IOS Press.
+                        </p>
+                    </div>
+
+                    <div class="card credential-item">
+                        <div class="credential-top">
+                            <span class="credential-kicker">Certification</span>
+                            <a href="https://www.coursera.org/account/accomplishments/verify/JSIE8LSRY90Z"
+                                target="_blank" rel="noopener noreferrer" class="inline-link">
+                                Verify
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17 17 7M7 7h10v10"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <h4>Generative AI with LLMs</h4>
+                        <p class="credential-meta">
+                            DeepLearning.AI &amp; AWS — Transformer architectures, prompt design, RAG pipelines,
+                            LoRA/QLoRA fine-tuning, and AWS SageMaker deployment.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Honors & Beyond Code -->
+        <section class="section" id="more">
+            <div class="two-col-minimal">
+                <div class="card">
+                    <h2 class="sub-heading">Recognition &amp; Leadership</h2>
+                    <ul class="compact-list">
+                        <li>
+                            <strong>Lead Developer, Excelsior Energy Capital (2026–Present)</strong> — Lead full-stack
+                            and AI platform engineer partnering directly with investment, finance, IR, and legal
+                            stakeholders to ship production financial data and LLM systems.
+                        </li>
+                        <li>
+                            <strong>Smart India Hackathon (2023)</strong> — Selected to represent SASTRA University at
+                            the national hackathon organized by the Government of India.
+                        </li>
+                        <li>
+                            <strong>Graphic Designing Lead, ACE (2022–23)</strong> — Led visual design for the
+                            Association of Computer Engineers and co-organized competitive programming contests.
+                        </li>
+                        <li>
+                            <strong>Ramanujan Mathematics Contest</strong> — National-level qualifier (AMTI); lifetime
+                            member of the Ramanujan Mathematical Society.
+                        </li>
+                        <li>
+                            <strong>Academic &amp; Quiz</strong> — MaRRS International Spelling Bee national qualifier;
+                            3rd place, College Quiz Championship.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h2 class="sub-heading">Beyond Code</h2>
+                    <ul class="compact-list">
+                        <li>
+                            <strong>Design &amp; Video Editing</strong> — Enjoy crafting posters, motion edits, and
+                            clean visual storytelling.
+                        </li>
+                        <li>
+                            <strong>Sports</strong> — Play cricket, soccer, and badminton; closely follow F1, soccer,
+                            cricket, basketball, football, and tennis.
+                        </li>
+                        <li>
+                            <strong>Outdoors &amp; Photography</strong> — Hiking around mountains and waterfalls in the
+                            Pacific Northwest with a camera.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Footer -->
+        <footer class="site-footer" id="contact">
+            <div class="footer-top">
+                <div>
+                    <h2>Get in touch</h2>
+                    <p class="footer-desc">
+                        Always glad to connect on production AI systems, software engineering roles, or interesting
+                        technical problems.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <a href="mailto:keshavnarayan1702@gmail.com">keshavnarayan1702@gmail.com</a>
+                    <a href="https://linkedin.com/in/keshavnarayan1702/" target="_blank"
+                        rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="https://github.com/keshav2862" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Keshav Narayan Srinivasan</span>
+                <span>Bellevue, WA</span>
+            </div>
         </footer>
-    </section>
+    </main>
 
     <script src="script.js"></script>
 </body>
